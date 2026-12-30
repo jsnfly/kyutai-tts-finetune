@@ -1,0 +1,50 @@
+de train Wo hast du denn die schönen Gläser her? Die passen ja genau zu unseren Tellern!
+de train Ach, da bist du ja!
+en train Would you mind holding the door for a second? I've got both hands full.
+de train An den Ärmeln hängen noch lauter kleine Fäden, und unten am Saum fehlt ein Stück Stoff. Holst du mir bitte Nadel und Garn? Bis wir losmüssen, kriege ich das bestimmt noch hin.
+de train Hör mal, wie still es plötzlich ist.
+de train Im Beet neben der Terrasse wächst jetzt Petersilie. Gestern habe ich sogar ein paar Erdbeeren entdeckt.
+en train "Wait, did you say Thursday or Tuesday?" I asked. She checked the calendar, frowned, and turned it around so I could see. We'd both been looking at the wrong month.
+de train Der nächste Zug nach Zürich fährt heute von Gleis zwölf. Abfahrt ist um siebzehn Uhr dreiundvierzig.
+de train "Komm her!", rief Paul vom anderen Ufer. "Hier ist das Wasser ganz flach!" Ich zog die Schuhe aus und setzte vorsichtig einen Fuß in den Fluss. Von wegen flach! Schon beim zweiten Schritt stand ich bis zu den Knien im Wasser.
+de val Ich würde den blauen Pullover nehmen, wenn er an den Ärmeln etwas länger wäre.
+de train Möchtest du lieber Kaffee oder Tee?
+en train There's a narrow path through the woods just beyond the bridge. Follow it until you reach the shore.
+de train Ich habe heute Morgen das Update installiert. Seitdem steht da nur noch "Please try again later."
+de train "Nimm ruhig noch ein Stück", sagte meine Großmutter und schob mir den Teller hin. Ich wollte schon nein sagen, als mir der Duft von warmer Butter, Zimt und säuerlichen Äpfeln in die Nase stieg. Was hättest du an meiner Stelle gemacht?
+de train Wer hätte das gedacht?
+de train Wenn wir die Tür zur Küche öffnen, zieht die Wärme durch den ganzen Flur. Im Schlafzimmer bleibt es trotzdem kühl.
+en train The first train leaves at a quarter past eight, which gives us just enough time to grab a coffee.
+de train Früher konnte mein Großvater jede Uhr reparieren. Auf seinem Schreibtisch lagen winzige Schrauben, Zahnräder und Federn. Als ich ihn einmal fragte, woher er wusste, welches Teil wohin gehörte, hielt er sich eine Uhr ans Ohr. "Hörst du das?" Ich nickte. "Siehst du", sagte er zufrieden, "sie sagt es mir doch selbst."
+de train Nein, links! Die andere Tür!
+en val How much time do we have before the last ferry leaves the island?
+de train Die Kinder liegen längst im Bett. Ich lese noch ein paar Seiten und mache dann das Licht aus.
+de train Manchmal hilft es, die Frage anders zu stellen. Stell dir vor, du möchtest wissen, wie tief ein Brunnen ist. Du lässt einen Stein hineinfallen und misst die Zeit, bis du unten das Wasser plätschern hörst. Reicht das schon für eine genaue Antwort?
+de train Für das Meeting am Freitag brauche ich noch dein Feedback. Schaffst du das bis morgen früh?
+en train I searched every shelf in the kitchen, emptied two drawers and even checked the fridge. Then my daughter walked in, took one look at me and burst out laughing. My glasses were on my head.
+de train Zwei Kugeln Eis, bitte. Eine mit Zitrone und eine mit süßer Sahne und heißen Kirschen.
+de train Das ist doch nicht dein Ernst!
+de train "Du füllst erst die Flasche und fühlst dann hier am Rand, ob sie dicht ist." Ich drehte den Verschluss vorsichtig zu. Ein dünner Strahl schoss quer über den Tisch. "Tja", meinte sie, "jetzt wissen wir es."
+en train Really? All three of them?
+de train Nachts sinkt die Temperatur auf minus sechs Grad. Am Nachmittag erwarten wir im Süden kräftige Schauer und örtlich Gewitter.
+de val "Komm bitte mal her", sagte sie leise. "Siehst du den hellen Stern über der Kirche?"
+de train Seit vier Tagen versuche ich, dir diesen Brief zu schicken. Heute ist er zum dritten Mal zurückgekommen.
+de train Das Schild am Eingang stand noch auf "Open", aber die Tür war zu. Dann sah ich den kleinen Zettel an der Scheibe. "Back in five minutes." Ob sich das Warten lohnte? Der Zettel war vom Vortag.
+en train Is it worth driving all the way back, or should we just catch the next bus home?
+de train Auf dem Bürgersteig stand eine Kiste voller Bücher. Ganz oben lag ein dünner Band mit einem grünen Einband. Als ich ihn aufschlug, fiel eine Postkarte heraus. Auf der Vorderseite sah man den Kölner Dom im Schnee. Ich drehte die Karte um und erkannte sofort die Handschrift meiner Mutter. Aber wer war die Frau, an die sie geschrieben hatte?
+de train Der schmale Weg führt zwischen der alten Kirche und dem Kirschbaum hindurch bis zur hölzernen Brücke.
+de train Psst! Da bewegt sich was.
+en train For years, the old radio on the windowsill had been stuck on the same station. One evening, in the middle of the weather forecast, a familiar voice cut in. "Can anybody hear me?" I leaned closer. It was my brother, testing a tiny transmitter he'd built in the garage. I opened the window and shouted, "Loud and clear!"
+de train Was für ein Lärm! Könnt ihr die Bohrmaschine wenigstens während der Mittagspause ausschalten?
+de train Sechsunddreißig Euro und achtzig Cent für zwei Erwachsene und ein Kind? Dann nehmen wir lieber die Familienkarte. Die kostet zwar drei Euro mehr, aber damit dürfen wir morgen noch einmal rein.
+de val Als die Verbindung wieder da war, hörte ich nur noch "See you next week!"
+de train Warte, ich sehe noch mal nach.
+de train Wenn du den Regler nach rechts drehst, wird der Ton höher. Die Lautstärke stellst du mit dem linken Knopf ein.
+de train Ich dachte, die Fähre wäre schon weg. Doch kaum hatte ich den Rucksack abgestellt, tauchte hinter der nächsten Biegung ein weißes Schiff auf. Die Frau am Steg winkte mir zu. "Na los! Worauf warten Sie noch?"
+de train Je mehr ich darüber nachdenke, desto weniger verstehe ich, weshalb wir überhaupt so früh aufstehen müssen.
+de train Wieso ausgerechnet ich?
+de train "Ist das hier noch frei?" Der ältere Herr am Fenster nahm seinen Hut vom Sitz. "Natürlich, bitte sehr." Erst als der Zug anfuhr, bemerkte ich, dass wir beide dieselbe Zeitung lasen, auf genau derselben Seite.
+de train Ein bisschen Mehl, eine Prise Salz und zwei gehäufte Löffel Zucker. Mehr brauchst du für den Teig wirklich nicht.
+en train The wind had dropped by the time we reached the top. Below us, the lights of the village flickered on, one by one. For a moment we just stood there, too tired to speak and too happy to leave.
+de train Oh, wie schön! Ich hätte nie gedacht, dass die Rosen nach diesem langen Winter noch einmal blühen würden.
+de val Wir standen schon vor der Tür, als meine Schwester mich fragte, ob ich die Karten dabei hätte. Ich griff in die leere Jackentasche und wusste plötzlich ganz genau, wo die Karten lagen. Zu Hause auf dem Klavier!

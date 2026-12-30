@@ -1,0 +1,11 @@
+# Training and experiments, Python 3.12. Deployment only needs stock Moshi.
+torch==2.7.1
+moshi==0.2.11
+huggingface-hub==0.33.5
+safetensors==0.5.3
+sphn==0.1.12
+numpy==2.2.6
+scipy==1.16.3
+openai-whisper==20250625
+pyarrow==20.0.0
+pytest>=8.3.3
